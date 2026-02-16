@@ -1,0 +1,20 @@
+// REST API design-JSON DATA
+
+GET/USERS - HTML DOCS RENDER
+
+GET/api/USERS - LIST ALL USERS done
+
+GET/api/USERS/1 - LIST YHE USER WITH ID 1
+GET/api/USERS/2 - LIST THE USER WITH ID 2
+dynamic path parameters
+GET/api/USERs/:id
+:id -> variable  ! dynamic 
+
+POST/api/USERS - CREATE NEW USER
+
+PATCH/api/USERS/1 - EDIT THE USER WITH ID 1
+
+DELETE/api/USERS/1 - DELETE THE USER WITH ID 1
+
+
+
