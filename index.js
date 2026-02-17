@@ -5,7 +5,7 @@ const app = express();
 
 const PORT = 8000;
 const fs= require("fs");
-
+//middleware
 app.use(express.urlencoded({extended:false}));
 //routes 
 
